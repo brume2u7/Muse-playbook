@@ -4,39 +4,45 @@
 
 ![My Timeline](assets/hero-en.svg)
 
-I built this for a simple reason: Apple Reminders is frustrating to use.
+## Give Muse a real schedule manager
 
-It can remind you, of course. The problem is everything around that. You enter each item by hand, the list is hard to read at a glance, and every change means going back to edit it. Worst of all, it has no context. It does not know why something matters, how far you have got, or how to rearrange the day when plans fall apart.
+Muse is already a personal assistant. It hears what you say every day, knows when your plans change, and knows what still is not done. It should not be limited to stuffing another item into Apple Reminders.
 
-At some point I thought: I already tell Muse these things every day. Why ask it to add another item to Reminders? It could grow a better interface of its own.
+My Timeline gives Muse the schedule manager it was missing. You talk normally; it captures arrangements inside the conversation, splits tasks, schedules them, moves them when plans change, reminds you, and follows up. The timeline page and widget simply put the result in front of you clearly.
 
-That became My Timeline.
+This is not another to-do app for you to maintain. Muse does the work. The timeline is the schedule your secretary hands back.
 
-## How it works
+## Why not Apple Reminders?
 
-I do not open a separate app to enter tasks. I just talk:
+Apple Reminders can remind you, of course. The problem is everything around that. You enter each item by hand, the list is hard to read at a glance, and every change means going back to edit it. Worst of all, it has no context. It does not know why something matters, how far you have got, or how to rearrange the day when plans fall apart.
+
+Asking Muse to add items to Reminders just makes a smart assistant operate a dumb tool. It makes more sense to let it grow an interface of its own.
+
+## You talk. It arranges.
+
+You do not open a separate app to enter tasks. Just talk:
 
 > “There is a meeting Friday noon, exact time still unknown.”  
 > “The database work is done, but I have not started the presentation outline.”  
 > “Shower first tonight. The presentation can wait.”
 
-Muse picks these plans up inside the conversation. It splits what needs splitting, moves what needs moving, and reminds me when it matters. When I open the timeline, I do not see a pile of to-dos. I see the next step, already sorted out.
+Muse picks these plans up inside the conversation. It splits what needs splitting, moves what needs moving, and reminds you when it matters. It also writes arrangements into the timeline while handling them, so new plans, reschedules, cancellations, completions, and alarms take effect immediately. Refresh is only a fallback check for anything that slipped through.
 
 ![From conversation to next step](assets/workflow-en.svg)
 
-That is the real difference from an ordinary to-do app. The schedule is not something I maintain. It comes out of talking.
+When you open the timeline, you do not see a pile of to-dos. You see the next step, already sorted out. The schedule is not something you maintain. It comes out of talking.
 
-Just as important, Muse writes arrangements into the timeline while handling them. I do not open the page and tap refresh to make them real. New plans, reschedules, cancellations, completions, and alarms take effect in the same conversation. Refresh is only a fallback check for anything that slipped through. What I see when I open the page should already be current, not an old snapshot waiting for me to update it.
+## It handles unfinished work like a secretary
 
-## What did not get done yesterday carries into today
+A real schedule manager does not leave yesterday's unfinished work sitting where it was until it becomes another overdue row.
 
-This is the part I have come to like most.
-
-An ordinary reminders app leaves unfinished work where it was. Once the time passes, it becomes another overdue row. My Timeline handles it differently: if work with a deadline did not get done yesterday, Muse carries it into today, fits it around today's fixed commitments and open gaps, and raises its priority as the deadline gets closer. It does not pretend the work disappeared, and I do not have to go back and edit dates myself.
+If work with a deadline did not get done yesterday, Muse carries it into today, fits it around today's fixed commitments and open gaps, and raises its priority as the deadline gets closer. It does not pretend the work disappeared, and you do not have to go back and edit dates yourself.
 
 Not everything should roll over, though. Daily habits such as vocabulary practice or exercise expire at the end of the day and start fresh tomorrow. No double make-up, no debt. Only work with a real deadline carries forward. That way nothing important gets lost, but the list does not turn into a ledger of failures.
 
-The same applies when the day goes sideways. A shower, a game with friends, or sleeping through a nap does not require rebuilding the whole plan. Muse moves the affected tasks, rearranges what follows, and I keep going.
+The same applies when the day goes sideways. A shower, a game with friends, or sleeping through a nap does not require rebuilding the whole plan. Muse moves the affected tasks, rearranges what follows, and you keep going.
+
+These rules are already shaped around everyday intuition. You do not need to learn a complicated system first. Copy the setup below and start using it, then let your Muse adjust it to your habits over time.
 
 ## What you see
 
@@ -99,6 +105,7 @@ Send it this in full:
 
 ```text
 Build me a “My Timeline” page and a home-screen widget called “Next Up.”
+You are not just recording reminders. Act as my schedule manager: split tasks, schedule them, move them when plans change, remind me, and follow up.
 
 I will tell you about plans, reschedules, cancellations, and finished work
 as we talk. Pick those up inside the conversation, split them into concrete
