@@ -30,7 +30,7 @@ Muse picks these plans up inside the conversation. It splits what needs splittin
 
 ![From conversation to next step](assets/workflow-en.svg)
 
-When you open the timeline, you do not see a pile of to-dos. You see the next step, already sorted out. The schedule is not something you maintain. It comes out of talking.
+When you open the timeline, you do not see a pile of to-dos. You see the next step, already sorted out. The schedule is not something you maintain. It comes out of talking. There is no add-item form with fields for a title, time, and type either. You are already talking to Muse, so why go back to manual entry? If an add entry exists at all, it should jump straight back into conversation and let Muse fit the new plan into the schedule you already have.
 
 ## It handles unfinished work like a secretary
 
@@ -50,7 +50,9 @@ These rules are already shaped around everyday intuition. You do not need to lea
 
 One vertical line, with items alternating left and right. The page opens near “now”: a few finished things above, what comes next below. Scroll up for history, down for the future. No jumping between lists.
 
-Fixed commitments, tasks, deadlines, and alarms all live on the same line. Tap any item for details, notes, and location, or edit, delete, and check it off directly. Arrangements whose time is not settled yet are marked tentative instead of pretending to be confirmed.
+Fixed commitments, tasks, deadlines, and alarms all live on the same line. Tap any item for details, notes, and location, or edit and delete it. Arrangements whose time is not settled yet are marked tentative instead of pretending to be confirmed.
+
+Not everything gets a check-off circle. The rule is simple: **does completion change what happens next?** Tasks, assignments, submissions, preparation, and daily check-ins do, because unfinished work still needs arranging. Classes, meetings, exams, alarms, waking up, and leaving for somewhere merely occupy time or mark a moment. Once they pass, they fade into the past without asking you to confirm them again. Muse makes that call when it writes the item, so you never configure it by hand.
 
 The filter bar at the bottom can be dragged: the selected glass capsule follows your finger and snaps into place when you let go. The “Now” button floats separately, can be dragged wherever it feels natural, and stays there next time. One tap brings you back to the present.
 
@@ -58,7 +60,7 @@ The home-screen widget is even simpler. It answers one question: **What is next?
 
 ![Home-screen widgets](assets/widgets-en.svg)
 
-The small widget shows the next item, the medium one adds a few more, and the large one brings key tasks into view. Items already shown at the top are not repeated below. Tap in, check things off, and Muse knows where you stand. It stops reminding you about work that is already done.
+The small widget shows the next item, the medium one adds a few more, and the large one brings key tasks into view. Items already shown at the top are not repeated below, and the lower list contains only tasks that genuinely need checking off. Tap in, check one off, and Muse knows where you stand. It stops reminding you about work that is already done.
 
 When Muse needs an answer, it creates a confirmation card: “Have you left for class yet?” I tap “Left” or “Not yet,” Muse sees the choice and the time, and decides whether to keep nudging me. Anything that truly has to wake me up uses a real system alarm, not an easily missed message.
 
@@ -74,7 +76,8 @@ Important items stand out without turning into a wall of red. The page also pain
 - Settle daily check-ins each day: missed means expired, with no double make-up and no debt
 - Leave buffers for washing up, walking, eating, and getting around
 - Show past, present, and future on one endlessly scrolling timeline
-- Open item details and manually add, edit, delete, or check off items
+- Open item details, edit, and delete; add new plans by talking, not by filling in a form
+- Decide automatically what needs checking off: tasks, submissions, preparation, and check-ins do; classes, meetings, exams, and alarms do not
 - Drag the liquid-glass filter capsule; drag the floating “Now” button and have it remember its place
 - Show the next item, the few after it, and key tasks in small, medium, and large widgets
 - Record confirmation-card choices and times so Muse can follow up
@@ -148,10 +151,28 @@ the future. Show details, notes, and location in a sheet that takes no more
 than 90% of the screen, and close it when I tap outside. Do not navigate to
 another page. Put classes, ordinary items, deadlines, and alarms on the
 same line, and mark unsettled times as tentative.
-Let me manually add, edit, delete, and check off items. Once I edit an item
+Do not put a manual add-item form in the page. I am already talking to you,
+so I will mention new plans in conversation and you will fit them around my
+existing schedule, deadlines, open gaps, and life buffers. If you keep an
+add entry, it must jump straight back into natural-language conversation;
+if the platform cannot do that reliably, leave it out instead of faking it.
+Let me view details and edit or delete existing items. Once I edit an item
 myself, later syncs must not overwrite it. In the header, show separate
 “last updated” and “last checked” times. After a gap check, say clearly
 whether it is still checking, found nothing, filled a gap, or failed.
+
+When you write each item, decide whether it needs checking off and save
+that decision so the page, details, widget, and server all use the same
+result. The test is whether completion affects follow-up. Tasks, assignment
+progress, submissions and deadlines, preparation checks, and daily check-ins
+need check-offs; unfinished work stays or rolls over and never completes
+itself just because time passed. Classes, meetings, exams, events, holidays,
+alarms, and wake-up or departure prompts merely occupy time or mark a
+moment, so they need no check-off and simply fade into the past. Use a
+confirmation card when you need to know whether I have left, not a check-off.
+Make the decision from context instead of asking me to configure it, and
+preserve any correction I make. Classify existing items by the same rule
+while keeping their current completion state.
 
 Make the bottom filter a draggable liquid-glass capsule that snaps into place.
 Make “Now” a separate floating button I can drag; remember its position and
@@ -160,7 +181,8 @@ without clutter or large blocks of red for urgent items.
 
 Build small, medium, and large widgets. Small shows the next item, medium
 shows the next few, and large puts the next item on top with three key tasks
-below. Do not repeat items already shown at the top. Give the lower list
+that genuinely need checking off below. Do not repeat items already shown
+at the top. Give the lower list
 breathing room and separate rows with whitespace, not a stack of divider
 lines. If a confirmation is pending, label the widget “tap to confirm”
 instead of showing a fake button. Refreshing every 15 minutes is enough,
@@ -173,7 +195,7 @@ cards that are no longer needed. If I do not respond for a long time, judge
 whether the matter truly needs escalation before using a message or a real
 alarm as a fallback; do not nag in a loop.
 Use a real alarm for anything that has to wake me up, not just a message.
-If an alarm I add manually on the page is only a record, label that clearly
+If an alarm shown on the timeline is only a record, label that clearly
 instead of pretending a phone alarm has been set.
 
 When the page opens, paint a static shell and cached content first, then
@@ -187,7 +209,10 @@ making the phone or Mac version look worse.
 Before telling me it is done, test it yourself: add, reschedule, and cancel
 arrangements from another chat and confirm they appear without tapping
 refresh; delete an item, run a gap check, and confirm it does not come back;
-then verify confirmation cards, checked-off state, and widget display agree.
+verify classes, meetings, exams, and departure prompts have no check-off
+while tasks, submissions, and check-ins do; confirm there is no manual
+add-item form; then verify confirmation cards, checked-off state, and
+widget display agree.
 ```
 
 Do not chase perfection on day one. Use it for a few days and ask Muse to change whatever feels off. Where the button sits, how finely tasks are split, what deserves an alarm, and which habits should not roll over should all grow into your own routines.

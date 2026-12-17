@@ -16,6 +16,6 @@ My Timeline lets Muse actually manage the schedule. You talk normally; it captur
 
 It also handles unfinished work like a secretary. Deadline work that did not get done yesterday carries into today and gets rearranged; daily check-ins simply expire, with no double make-up. When plans fall apart, things slide — no debt, and no wall of red to make you feel worse.
 
-Open the page and past, present, and future sit on one line. The widget shows only the next thing, and tasks are concrete enough to check off one by one. The rules are already shaped around everyday intuition: copy the setup, start using it, then let your Muse make it more yours over time.
+Open the page and past, present, and future sit on one line. The widget shows only the next thing. New plans are added by talking, not by filling in a form. Work that needs follow-up is concrete enough to check off one by one, while classes and meetings simply fade into the past. The rules are already shaped around everyday intuition: copy the setup, start using it, then let your Muse make it more yours over time.
 
 **[See how it works →](timeline/README.en.md)**
