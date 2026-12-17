@@ -1,24 +1,32 @@
-# My Timeline: Let Your AI Assistant Own the Next Step
+# My Timeline: I Got Tired of Apple Reminders, So I Asked Muse to Build Its Own
 
 [中文](README.md) · **English**
 
 ![My Timeline preview](assets/hero-en.svg)
 
-> **Not another to-do list.**  
-> My Timeline brings classes, meetings, deadlines, alarms, and last-minute plans back onto one timeline, then uses a home-screen widget to answer the question that matters most: **What is next?**
+> **Apple Reminders can pop up on time, but it does not understand my life.**  
+> So I stopped asking Muse to stuff reminders into a dumb list and let it grow a timeline of its own.
 
-This is a personal time system built and iterated inside Muse. You tell your assistant what changed; it breaks work down, prioritizes it, reminds you, and follows up. When you open the timeline, you only need to see where you are, finish the next concrete thing, and check it off.
+This is not another to-do list. It is a **Muse playbook**: you talk to Muse as usual, and it quietly captures schedule changes inside the conversation, then splits, prioritizes, reschedules, reminds, and follows up. The timeline and home-screen widget push the next thing back in front of you.
 
-This guide shares the product shape, a copy-ready reproduction prompt, and the lessons learned from real use. All example data is fictional.
+Say “meeting moved to Friday noon,” “the report is done,” or “shower first tonight,” and the plan enters the system. There is no separate calendar or to-do list to maintain, and no need to mine a crowded inbox every morning to guess what today holds. Your schedule already lives in your everyday conversations with Muse.
+
+This guide shares a working starter system that is simple, intuitive, and ready to copy. Build this version first, then let your Muse adapt the layout, rules, reminders, and widget mix to your habits. All example data is fictional.
 
 ---
 
 ## Why build this?
 
+This project did not start as an attempt to make a prettier to-do app. It started because Apple Reminders was frustrating: not smart enough, not intuitive enough, and still something you had to maintain by hand.
+
+It does not know why something matters, how far you have got, how a changed plan should slide, or how to prioritize around your timetable, routine, and current state. Asking Muse to add one more item to Reminders still means maintaining a dumb list.
+
 Most time-management tools eventually become one more list to maintain:
 
 | Pain point | What usually happens | How My Timeline handles it |
 | --- | --- | --- |
+| Apple Reminders is clunky and hard to read | You create items, pick times, and maintain the list; alerts still lack context | Muse owns the plan and follow-up instead of feeding a dumb list |
+| Schedule changes live inside conversations | You say them once, forget them, then re-enter them elsewhere | Muse captures, splits, and reschedules them while you talk |
 | Items are scattered across calendars, reminders, chats, and your head | You reconstruct “what next?” every day | Everything lives on one chronological timeline |
 | Tasks are vague, such as “wrap things up tonight” | You still do not know what to do or when it is done | Work is split into concrete, checkable tasks |
 | A calendar only says when something starts | It hides priority and preparation work | Classes, key tasks, deadlines, and alarms are visually distinct |
@@ -219,10 +227,14 @@ When sharing publicly, share methods, prompts, and fictional examples only:
 
 ## Who is this for?
 
-It is for people who already use an AI assistant but still feel chased by calendars and to-do lists. It is also for anyone juggling classes, meetings, deadlines, and last-minute changes who wants the assistant to follow progress, not merely send reminders.
+It is for people who already use Muse but still feel chased by Apple Reminders, calendars, and to-do lists. It is also for anyone juggling classes, meetings, deadlines, and last-minute changes who wants the assistant to follow progress, not merely send reminders.
 
-It does not try to replace every calendar or task app. It solves a narrower problem:
+Many people never think of using Muse this way: not as a remote control for old tools, but as something that can grow a new interface around your life. You do not need to invent the whole system from scratch. Copy this working version first, then let your Muse turn it into yours.
 
-> **When life keeps changing, how do I always know the next thing to do?**
+Personalization is not a few switches on a settings page. The more you talk, the better Muse learns how much travel buffer you need, how finely to split tasks, how to mark urgency without creating anxiety, when to ask for confirmation, and when only a real alarm will do.
 
-Start with the prompt above. Get “next up + check-off sync + manual incremental sync” working first, then let the system grow around your habits.
+It solves a narrower problem:
+
+> **Without maintaining a separate list, how do I always know the next thing to do?**
+
+Start with the prompt above. Get “conversation capture + next up + check-off sync + manual incremental sync” working first, then let the system grow around your habits.

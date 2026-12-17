@@ -8,23 +8,25 @@ Every project comes from real daily use and continuous iteration. Each guide exp
 
 ## Featured project
 
-### [My Timeline: Let Your AI Assistant Own the Next Step](timeline/README.en.md)
+### [My Timeline: I Got Tired of Apple Reminders, So I Asked Muse to Build Its Own](timeline/README.en.md)
 
 [![My Timeline preview](timeline/assets/hero-en.svg)](timeline/README.en.md)
 
-**Not another to-do list.**
+**This is not another to-do list. It is a Muse playbook.**
 
-When classes, meetings, deadlines, and last-minute plans are scattered across calendars, reminder apps, and chat history, you have to reconstruct the same answer every day: *What should I do next?*
+Apple Reminders can pop up on time, but it does not understand your life. You still maintain every item yourself, the list is hard to read at a glance, and every change means reorganizing it again. If you already have Muse, why ask it to stuff reminders into a dumb list?
 
-My Timeline puts everything back on one timeline. You tell your assistant what changed; it breaks work into concrete tasks, prioritizes it, reminds you, and follows up. The home-screen widget answers one question: **What is next?**
+My Timeline works differently. You simply talk to Muse as usual — “meeting moved to Friday noon,” “the report is done,” “shower first tonight” — and it captures the schedule inside the conversation. It splits, prioritizes, reschedules, reminds, and follows up, then pushes the next thing onto your timeline and home-screen widget.
 
+- No separate calendar or to-do list to maintain, and no daily inbox mining to find your schedule
 - Open at “now” and see past, present, and future on one line
-- Break vague work into tasks you can actually check off
-- Sync completion back to the assistant so it stops guessing
-- Small, medium, and large widgets for the next item and key tasks
+- Break work into tasks you can actually check off; completion flows back to Muse
+- The widget answers one question: **What is next?**
 - Manual, incremental sync with past items frozen
 - Built-in life buffers, gentle rescheduling, and no wall of red alerts
-- A copy-ready prompt, acceptance checklist, and real iOS, Mac, and Windows lessons
+- Copy a working starter system first, then let your Muse adapt the layout, rules, and widget mix to you
+
+Personalization is not a theme picker. It grows through conversation: how much travel buffer you need, how finely tasks should be split, how urgency should look, when to ask for confirmation, and when only a real alarm will do. **Without talking to Muse, this system never grows into yours.**
 
 **[See the visuals, pain-point analysis, and reproduction guide →](timeline/README.en.md)**
 
