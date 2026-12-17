@@ -42,6 +42,8 @@ Not everything should roll over, though. Daily habits such as vocabulary practic
 
 The same applies when the day goes sideways. A shower, a game with friends, or sleeping through a nap does not require rebuilding the whole plan. Muse moves the affected tasks, rearranges what follows, and you keep going.
 
+It also avoids vague entries like “wrap things up tonight,” which sound efficient and tell you almost nothing. Work is split until each step can be checked off on its own: “Report: insert screenshots,” “Presentation prep: outline only.” And the schedule leaves room for washing up, walking, eating, and getting around instead of packing the day to the minute.
+
 These rules are already shaped around everyday intuition. You do not need to learn a complicated system first. Copy the setup below and start using it, then let your Muse adjust it to your habits over time. It is especially attuned to university life, where timetables, academic calendars, assignment deadlines, exams, and gaps between classes all have to be considered together.
 
 ## What you see
@@ -60,25 +62,7 @@ The small widget shows the next item, the medium one adds a few more, and the la
 
 When Muse needs an answer, it creates a confirmation card: “Have you left for class yet?” I tap “Left” or “Not yet,” Muse sees the choice and the time, and decides whether to keep nudging me. Anything that truly has to wake me up uses a real system alarm, not an easily missed message.
 
-## Details I care about
-
-**Tasks should not be vague.**  
-“Wrap things up tonight” sounds efficient and means almost nothing. Wrap up what? How will you know it is done? Tasks on the timeline are split until each one can be checked off on its own: “Report: insert screenshots,” “Presentation prep: outline only.”
-
-**Leave room for real life.**  
-Washing up, walking, eating, and getting back home all take time. A schedule packed to the minute looks disciplined and collapses the first time you run late.
-
-**Urgent does not have to mean red.**  
-A wall of red mostly makes you want to look away. Important things can stand out without shouting.
-
-**Do not overwrite what I changed myself.**  
-Items I add, edit, or delete should stay that way. Deleted work must not reappear during the next check, duplicates should merge, and cancelled arrangements should actually disappear.
-
-**Let the past stay in the past.**  
-Finished items remain on the timeline, but later updates do not keep rereading and rewriting them. Muse only handles the future and whatever changed. That is faster and uses less quota.
-
-**Opening it should feel instant.**  
-The page paints cached content first, then swaps in the latest data. No blank screen while something in the background catches up — especially on desktop. Make someone wait once, and they may not tap it again.
+Important items stand out without turning into a wall of red. The page also paints what it already has first, then swaps in the latest data, instead of leaving you staring at a blank screen.
 
 ## What it can do now
 
