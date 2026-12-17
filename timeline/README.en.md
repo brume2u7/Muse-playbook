@@ -48,7 +48,7 @@ These rules are already shaped around everyday intuition. You do not need to lea
 
 One vertical line, with items alternating left and right. The page opens near “now”: a few finished things above, what comes next below. Scroll up for history, down for the future. No jumping between lists.
 
-Classes, tasks, deadlines, and alarms all live on the same line. Tap any item for details, notes, and location, or edit, delete, and check it off directly. Arrangements whose time is not settled yet are marked tentative instead of pretending to be confirmed.
+Fixed commitments, tasks, deadlines, and alarms all live on the same line. Tap any item for details, notes, and location, or edit, delete, and check it off directly. Arrangements whose time is not settled yet are marked tentative instead of pretending to be confirmed.
 
 The filter bar at the bottom can be dragged: the selected glass capsule follows your finger and snaps into place when you let go. The “Now” button floats separately, can be dragged wherever it feels natural, and stays there next time. One tap brings you back to the present.
 
@@ -85,7 +85,7 @@ The page paints cached content first, then swaps in the latest data. No blank sc
 - Capture plans, reschedules, cancellations, and completions from everyday conversation and write them straight into the timeline
 - Read future items and completion state before planning, so new arrangements do not collide with existing ones
 - Split vague work into concrete steps that can be checked off one by one
-- Keep classes, ordinary items, deadlines, and alarms on one timeline, with tentative times clearly marked
+- Keep fixed commitments, ordinary items, deadlines, and alarms on one timeline, with tentative times clearly marked
 - Carry unfinished deadline work from yesterday into today and rearrange it
 - Settle daily check-ins each day: missed means expired, with no double make-up and no debt
 - Leave buffers for washing up, walking, eating, and getting around
@@ -128,9 +128,16 @@ so a gap check cannot resurrect something I removed.
 Save these rules as your long-term way of working, not just for this chat.
 Whichever chat we are in, write arrangements straight into the timeline
 while you handle them. Before planning, read future items, completion state,
-and pending confirmations. When we first set this up, ask me for my timetable,
-calendar, fixed commitments, and known deadlines. If key information is
-missing, ask instead of guessing. Mark unsettled times as tentative.
+and pending confirmations. When we first set this up, start from what you already
+know about me. Do not assume I am a student, and do not open by asking for a
+timetable. Ask only for missing basics that would actually affect scheduling,
+such as when I usually wake up and sleep, my fixed commitments, important
+near-term deadlines, and how I like to be reminded. Do not turn it into a form
+with every question at once. If I am a student, then ask about my timetable
+and academic calendar; if I work, ask about meetings, projects, and my work
+rhythm; otherwise adapt to my life. We can start before everything is known
+and fill in the gaps through conversation. Do not guess. Mark unsettled
+times as tentative.
 
 If work with a deadline did not get done yesterday, carry it into today.
 Fit it around today's fixed commitments and open gaps, account for how close
