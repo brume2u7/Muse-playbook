@@ -42,9 +42,7 @@ Not everything should roll over, though. Daily habits such as vocabulary practic
 
 The same applies when the day goes sideways. A shower, a game with friends, or sleeping through a nap does not require rebuilding the whole plan. Muse moves the affected tasks, rearranges what follows, and you keep going.
 
-These rules are already shaped around everyday intuition. You do not need to learn a complicated system first. Copy the setup below and start using it, then let your Muse adjust it to your habits over time.
-
-It is especially tuned for university life: timetables and academic calendars, course deadlines, exams, gaps between classes, departure time, and daily check-ins can all be considered together. If you are not a student, the core schedule manager still works; it simply adapts to your work and daily rhythm instead.
+These rules are already shaped around everyday intuition. You do not need to learn a complicated system first. Copy the setup below and start using it, then let your Muse adjust it to your habits over time. It is especially attuned to university life, where timetables, academic calendars, assignment deadlines, exams, and gaps between classes all have to be considered together.
 
 ## What you see
 
@@ -131,13 +129,12 @@ Save these rules as your long-term way of working, not just for this chat.
 Whichever chat we are in, write arrangements straight into the timeline
 while you handle them. Before planning, read future items, completion state,
 and pending confirmations. When we first set this up, start from what you already
-know about me. Do not assume I am a student, and do not open by asking for a
-timetable. Ask only for missing basics that would actually affect scheduling,
+know about my life. Ask only for missing basics that would actually affect scheduling,
 such as when I usually wake up and sleep, my fixed commitments, important
 near-term deadlines, and how I like to be reminded. Do not turn it into a form
 with every question at once. If I am a student, then ask about my timetable
-and academic calendar, and enable the student-specific tuning: schedule
-classes, academic-calendar milestones, assignment deadlines, exams, gaps
+and academic calendar, and schedule classes, academic-calendar milestones,
+assignment deadlines, exams, gaps
 between classes, departure buffers, and daily check-ins together.
 If I work, ask about meetings, projects, and my work
 rhythm; otherwise adapt to my life. We can start before everything is known
