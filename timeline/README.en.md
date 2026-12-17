@@ -23,7 +23,7 @@ Asking Muse to add items to Reminders just makes a smart assistant operate a dum
 You do not open a separate app to enter tasks. Just talk:
 
 > “There is a meeting Friday noon, exact time still unknown.”  
-> “The database work is done, but I have not started the presentation outline.”  
+> “The report is done, but I have not started the presentation outline.”  
 > “Shower first tonight. The presentation can wait.”
 
 Muse picks these plans up inside the conversation. It splits what needs splitting, moves what needs moving, and reminds you when it matters. It also writes arrangements into the timeline while handling them, so new plans, reschedules, cancellations, completions, and alarms take effect immediately. Refresh is only a fallback check for anything that slipped through.
@@ -96,6 +96,7 @@ The page paints cached content first, then swaps in the latest data. No blank sc
 - Record confirmation-card choices and times so Muse can follow up
 - Use real alarms for wake-ups, with reminders and confirmation cards for everything else
 - Treat refresh as a gap check only; freeze the past and update only the future and changes
+- Show separate “last updated” and “last checked” times, then say clearly whether the gap check found anything
 - Deduplicate automatically, preserve my own edits and deletions, and keep cancelled items gone
 - Paint cached content first on open, then replace it with the latest data
 
@@ -121,7 +122,15 @@ Refresh on the page is only a gap check. Opening the page must not trigger
 a full sync. Keep past items visible but frozen, and update only the future
 and whatever changed. Use stable identifiers to avoid duplicates. Do not
 overwrite items I added, edited, or deleted myself, and do not bring back
-cancelled or deleted items during a check.
+cancelled or deleted items during a check. Use soft deletes with tombstones
+so a gap check cannot resurrect something I removed.
+
+Save these rules as your long-term way of working, not just for this chat.
+Whichever chat we are in, write arrangements straight into the timeline
+while you handle them. Before planning, read future items, completion state,
+and pending confirmations. When we first set this up, ask me for my timetable,
+calendar, fixed commitments, and known deadlines. If key information is
+missing, ask instead of guessing. Mark unsettled times as tentative.
 
 If work with a deadline did not get done yesterday, carry it into today.
 Fit it around today's fixed commitments and open gaps, account for how close
@@ -132,29 +141,60 @@ Leave buffers for washing up, walking, eating, and getting around.
 Do not schedule to the minute. When plans break, slide and rearrange the
 affected work instead of making me edit a pile of dates myself.
 
+Once a day, after I would normally be awake, do a light tidy-up: check
+unfinished deadline work from yesterday, today's fixed commitments, and
+pending confirmations, then arrange today's next step. If I say I am
+sleeping in, do not disturb me at the usual time. Remind me only about
+things that are genuinely near or need a decision; do not spam me just
+to look proactive.
+
 Use a centered vertical line with items alternating left and right.
-Open near “now,” showing only a few recent past items.
-Let me scroll endlessly in both directions, and show item details in a sheet
-instead of navigating to another page. Put classes, ordinary items,
-deadlines, and alarms on the same line, and mark unsettled times as tentative.
-Let me manually add, edit, delete, and check off items.
+Open near “now,” showing only the three most recent past items in grey.
+Let me scroll endlessly in both directions: up for older history, down for
+the future. Show details, notes, and location in a sheet that takes no more
+than 90% of the screen, and close it when I tap outside. Do not navigate to
+another page. Put classes, ordinary items, deadlines, and alarms on the
+same line, and mark unsettled times as tentative.
+Let me manually add, edit, delete, and check off items. Once I edit an item
+myself, later syncs must not overwrite it. In the header, show separate
+“last updated” and “last checked” times. After a gap check, say clearly
+whether it is still checking, found nothing, filled a gap, or failed.
 
 Make the bottom filter a draggable liquid-glass capsule that snaps into place.
 Make “Now” a separate floating button I can drag; remember its position and
 return to the present when I tap it. Keep the interface simple and pleasant,
 without clutter or large blocks of red for urgent items.
 
-Build small, medium, and large widgets showing the next item, the few after
-it, and key tasks. Do not repeat items already shown at the top.
-Refreshing every 15 minutes is enough, and widget refreshes must not trigger
-a full sync.
+Build small, medium, and large widgets. Small shows the next item, medium
+shows the next few, and large puts the next item on top with three key tasks
+below. Do not repeat items already shown at the top. Give the lower list
+breathing room and separate rows with whitespace, not a stack of divider
+lines. If a confirmation is pending, label the widget “tap to confirm”
+instead of showing a fake button. Refreshing every 15 minutes is enough,
+and widget refreshes must not trigger a full sync.
 
 When you need an answer from me, create a confirmation card. After I choose,
 notice the option and time and adjust later reminders accordingly.
+The first answer stands and must not be changed by repeated taps. Withdraw
+cards that are no longer needed. If I do not respond for a long time, judge
+whether the matter truly needs escalation before using a message or a real
+alarm as a fallback; do not nag in a loop.
 Use a real alarm for anything that has to wake me up, not just a message.
+If an alarm I add manually on the page is only a record, label that clearly
+instead of pretending a phone alarm has been set.
 
-When the page opens, paint cached content first and then swap in the latest
-data. Do not leave me looking at a blank screen.
+When the page opens, paint a static shell and cached content first, then
+swap in the latest data. Do not leave me looking at a blank screen.
+Combine the data needed for opening into one request where possible and load
+it in parallel. If a request hangs, time out, retry automatically, and show
+a message I can understand. Do not load widget code on desktop, or page code
+in the widget. On Windows, reduce the glass blur if needed for speed, without
+making the phone or Mac version look worse.
+
+Before telling me it is done, test it yourself: add, reschedule, and cancel
+arrangements from another chat and confirm they appear without tapping
+refresh; delete an item, run a gap check, and confirm it does not come back;
+then verify confirmation cards, checked-off state, and widget display agree.
 ```
 
 Do not chase perfection on day one. Use it for a few days and ask Muse to change whatever feels off. Where the button sits, how finely tasks are split, what deserves an alarm, and which habits should not roll over should all grow into your own routines.
