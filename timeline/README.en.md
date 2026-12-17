@@ -46,6 +46,16 @@ It also avoids vague entries like “wrap things up tonight,” which sound effi
 
 These rules are already shaped around everyday intuition. You do not need to learn a complicated system first. Copy the setup below and start using it, then let your Muse adjust it to your habits over time. It is especially attuned to university life, where timetables, academic calendars, assignment deadlines, exams, and gaps between classes all have to be considered together.
 
+## It learns how your days actually work
+
+A good secretary does not ask “how long will that take?” every time. It learns from ordinary life: times you state outright, when you really start and finish, when you leave and arrive, and the pattern of check-offs and reschedules. Temporary conditions expire instead of hardening into permanent habits, and a correction is remembered.
+
+Starting something does not require tapping around the page either. Muse reminds you in chat; replying “okay” marks the start. Checking the task off or saying you are done marks the end. That teaches it real durations instead of treating the plan as if it were the result.
+
+It also watches the places where a schedule usually breaks. Every addition, reschedule, check-off, or deletion triggers a light check: do focused tasks collide, does a deadline have real work sessions before it, was today's check-in generated and placed, and did old follow-ups retire after completion? Background jobs may run alongside rest, but they still get an end reminder so you can confirm completion and close the program. The check looks only at what changed and the near-term schedule. No mysterious full scans, and no waiting for you to discover the gap.
+
+If you say you are skipping today's check-in, it disappears from the timeline and the rest of the day is rearranged. No “expired” row taking up space, and no double portion tomorrow.
+
 ## What you see
 
 One vertical line, with items alternating left and right. The page opens near “now”: a few finished things above, what comes next below. Scroll up for history, down for the future. No jumping between lists.
@@ -85,6 +95,14 @@ Important items stand out without turning into a wall of red. The page also pain
 - Treat refresh as a gap check only; freeze the past and update only the future and changes
 - Show separate “last updated” and “last checked” times, then say clearly whether the gap check found anything
 - Deduplicate automatically, preserve my own edits and deletions, and keep cancelled items gone
+- Rank “next up” by what matters now: unfinished key work today is not pushed below tomorrow's fixed commitments, while an imminent departure or fixed event rises in time
+- Notify Muse immediately about check-offs, unchecks, confirmation answers, edits, and deletions, then retire stale follow-ups and rearrange what comes next
+- Place work in concrete time blocks, never as an all-day label or a bare deadline; link deadlines to real work, check, and submit sessions
+- Generate daily check-ins automatically and place them in concrete slots; a skipped check-in is deleted, with no expired row and no double make-up
+- Keep focused tasks from overlapping; let background jobs run in parallel, with an end reminder to confirm completion and close the program
+- Learn habits from explicit statements, chat start confirmations, finish check-offs, and departure/arrival anchors, stored in a structured habit tree and read in relevant slices
+- Run an event-driven incremental audit after each change for overlaps, deadlines without work sessions, missing check-ins, and stale follow-ups
+- Load only recent past items, overdue work, and a bounded near-future window first, then page further in both directions instead of pulling all history at once
 - Paint cached content first on open, then replace it with the latest data
 
 ## Want your Muse to build one?
@@ -143,6 +161,77 @@ pending confirmations, then arrange today's next step. If I say I am
 sleeping in, do not disturb me at the usual time. Remind me only about
 things that are genuinely near or need a decision; do not spam me just
 to look proactive.
+
+Work must not sit as an all-day label or a bare deadline. Fit it into a
+concrete date and time block using fixed commitments, the deadline,
+expected duration, life buffers, and my habits. Mark it tentative only
+when placement genuinely cannot be decided yet, and keep responsibility
+for finding the slot. Link each deadline formally to its work, check,
+and submit sessions; do not guess from similar titles.
+Focused tasks must not overlap. A background job that runs without my
+attention may run alongside rest or light work, but mark it as background
+and remind me at the end to confirm completion and close the program.
+
+“Next up” must answer what I should do now, not merely find the nearest
+fixed commitment. Pending confirmations, imminent departures, and fixed
+events about to start come first. Next come today's and overdue unfinished
+checkable tasks; an all-day task counts as today and must not be demoted
+for lacking a clock time. Only when no such task remains should the
+current or next fixed commitment lead. Page and widgets share one ranking,
+and items shown at the top must not repeat below.
+
+When I check or uncheck something, answer a confirmation card, edit, or
+delete an item, you must receive the event immediately and react:
+retire checks and reminders that are no longer needed, and advance or
+rearrange what follows. Do not merely store the state for a later read.
+You do not need to message me every time, but you must know at once.
+If I explicitly skip something, or it expires with no follow-up value,
+delete it from the visible timeline and rearrange the rest. Do not leave
+an “expired” row. Keep an invisible skip/delete marker so gap checks and
+daily generation cannot bring it back. Event records must distinguish my
+action, your cleanup, and system expiry; never pretend I deleted it on
+the page when I did not.
+
+Daily check-ins must generate themselves at the start of each day.
+Do not depend on me opening the page or on one morning reminder remembering.
+Place each generated check-in in a concrete slot around the day; only when
+no safe slot exists should it stay tentative and raise a pending issue.
+Repeated generation must not duplicate it. A check-in I skip today must
+not return. Yesterday's unfinished check-in is deleted, with no debt and
+no double make-up.
+
+Learn my habits proactively instead of making me specify every duration
+and buffer. Keep a structured habit tree covering routines, travel between
+places, task durations, energy patterns, device and context constraints,
+life buffers, and reminder style. Store each parameter's estimate range,
+context, sample count, confidence, source type, last observation, and
+decay or expiry rule. Read only the relevant slice when scheduling;
+do not search all memory every time. Explicit statements and my
+corrections carry the most weight, real start/finish and departure/arrival
+anchors come next, and message gaps are weak evidence because conversation
+interrupts activity. Temporary conditions decay instead of becoming
+permanent traits.
+Put start confirmation in chat: remind me when it is time, and my reply
+“okay” or “started” marks the start. Checking off or telling you I am done
+marks the end. Do not force me to tap a start button in the timeline.
+Without a start anchor, a check-off proves completion only; never learn
+the planned duration as if it were the actual duration. Repeated check-offs
+must not double-count, and unchecking must withdraw the observation.
+
+After every addition, reschedule, check-off, uncheck, edit, deletion,
+confirmation, or check-in generation, run an event-driven incremental
+audit over only the changed items, their relations, and a bounded
+near-term window. No mysterious full scans. Check focused-task overlaps
+(using estimated duration when no end time exists), deadlines without
+linked work sessions, missing or unplaced daily check-ins, overdue work,
+duplicates, imminent tentative items, stale checks after completion, and
+expired unanswered confirmations. Deduplicate findings and resolve them
+automatically when fixed. Show them gently on the page; opening the page
+reads stored findings and must not trigger a full audit.
+Load only a few recent past items, overdue work, and a bounded near-future
+window first, then page further in both directions as I scroll. That is a
+loading window, not the limit of what exists. Paging must not reset scroll
+position or duplicate items.
 
 Use a centered vertical line with items alternating left and right.
 Open near “now,” showing only the three most recent past items in grey.
@@ -213,6 +302,12 @@ verify classes, meetings, exams, and departure prompts have no check-off
 while tasks, submissions, and check-ins do; confirm there is no manual
 add-item form; then verify confirmation cards, checked-off state, and
 widget display agree.
+Verify unfinished work today ranks ahead of tomorrow's fixed commitment
+and an imminent fixed event rises in time; a skipped check-in does not
+return; background work may overlap without a warning while focused
+overlap is caught; an unlinked deadline is flagged while a linked work
+session with a different title is not; daily generation is idempotent;
+and start/finish anchors learn from real duration.
 ```
 
 Do not chase perfection on day one. Use it for a few days and ask Muse to change whatever feels off. Where the button sits, how finely tasks are split, what deserves an alarm, and which habits should not roll over should all grow into your own routines.
