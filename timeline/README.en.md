@@ -44,6 +44,8 @@ The same applies when the day goes sideways. A shower, a game with friends, or s
 
 These rules are already shaped around everyday intuition. You do not need to learn a complicated system first. Copy the setup below and start using it, then let your Muse adjust it to your habits over time.
 
+It is especially tuned for university life: timetables and academic calendars, course deadlines, exams, gaps between classes, departure time, and daily check-ins can all be considered together. If you are not a student, the core schedule manager still works; it simply adapts to your work and daily rhythm instead.
+
 ## What you see
 
 One vertical line, with items alternating left and right. The page opens near “now”: a few finished things above, what comes next below. Scroll up for history, down for the future. No jumping between lists.
@@ -134,7 +136,10 @@ timetable. Ask only for missing basics that would actually affect scheduling,
 such as when I usually wake up and sleep, my fixed commitments, important
 near-term deadlines, and how I like to be reminded. Do not turn it into a form
 with every question at once. If I am a student, then ask about my timetable
-and academic calendar; if I work, ask about meetings, projects, and my work
+and academic calendar, and enable the student-specific tuning: schedule
+classes, academic-calendar milestones, assignment deadlines, exams, gaps
+between classes, departure buffers, and daily check-ins together.
+If I work, ask about meetings, projects, and my work
 rhythm; otherwise adapt to my life. We can start before everything is known
 and fill in the gaps through conversation. Do not guess. Mark unsettled
 times as tentative.
